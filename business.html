@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>business</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+      }
+
+li {
+  list-style: none;
+}
+a {
+  text-decoration: none;
+  color: gray;
+  font-size: 10px;
+  font-weight: bold;
+}
+a:hover {
+  color: orange;
+  font-weight: lighter;
+}
+header {
+  position: relative;
+  padding: 0;
+}
+.navbar {
+  width: 100%;
+  height: 60px;
+  
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: fixed;
+  top: 0px;
+  background-color: rgba(225, 225, 225, 0.47);
+  backdrop-filter: blur(11px);
+  z-index: 1999;
+}
+.navbar .logo a {
+  font-size: 60px;
+  font-weight: bold;
+  margin-left: 20px;
+}
+.navbar .links {
+  display: flex;
+  gap: 1.25rem;
+}
+
+.action_btn {
+  background-color: white;
+  color: orange;
+  padding: 0.5rem 2rem;
+  border: none;
+  outline: none;
+  border-radius: 10px;
+  font-size: 0.5rem;
+  cursor: pointer;
+  margin-right: 40px;
+  border-color: orange;
+}
+.action_btn:hover {
+  color: white;
+  background-color: orange;
+  scale: 1.05;
+}
+
+/* responsive design */
+@media (max-width: 500px) {
+  .navbar .links {
+    display: block;
+    position: absolute;
+    top: 0px;
+    right: 30px;
+    font-size: 15px;
+    background-color: white;
+  }
+  .navbar .action_btn {
+    display: none;
+  }}
+      body {
+        background-color: rgb(15, 14, 14);
+      }
+      h1 {
+        color: orange;
+        font-size: 70px;
+        text-align: center;
+        padding-bottom: 20px;
+        padding-top: 70px;
+      }
+      .top {
+        color: white;
+        text-align: center;
+      }
+      .sign {
+        text-align: center;
+      }
+      .sign a {
+        color: white;
+        border-radius: 20px;
+        border: 1px solid white;
+        text-decoration: none;
+        background-color: orange;
+      }
+      .bottom {
+        color: white;
+        text-align: center;
+      }
+      .bottom span {
+        color: orange;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="navbar">
+        <div class="logo"><a href="#"><img src="https://cdn.prod.website-files.com/630c89e33df16d6893e94a91/630d07362115daab7eefe2a9_Full%20Logo.svg"</a></div>
+        <ul class="links">
+            <li><a href="safeboda.html">Home</a></li>
+            <li><a href="business.html">SafeBoda for Business</a></li>
+            <li><a href="payment.html">Payments</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="blog.html">Our Blog</a></li>
+            <li><a href="faqs.html">FAQs</a></li>
+            <li><a href="joinus.html">Join Us</a></li>
+        </ul>
+        <a href="#" class="action_btn" onclick="alert('get more information by downloading our app on goggle store or apple store &#128519;')">DOWNLOAD APP</a>
+      </div>
+    </header>
+    <h1>SIGNUP NOW</h1>
+    <p class="top">
+      The ultimate all-in-one solution for transportation,delivery and payment
+      services to meet all employees' needs
+    </p>
+    <br />
+    <div class="sign"><a href="form.html">Create Account</a></div>
+    <br />
+    <p class="bottom">Trusted by <span>1.2+ million </span> users in uganda</p>
+  </body>
+</html>

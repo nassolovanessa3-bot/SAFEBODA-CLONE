@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>blog</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+      }
+
+li {
+  list-style: none;
+}
+a {
+  text-decoration: none;
+  color: gray;
+  font-size: 10px;
+  font-weight: bold;
+}
+a:hover {
+  color: orange;
+  font-weight: lighter;
+}
+header {
+  position: relative;
+  padding: 0;
+}
+.navbar {
+  width: 100%;
+  height: 60px;
+  
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: fixed;
+  top: 0px;
+  background-color: rgba(225, 225, 225, 0.47);
+  backdrop-filter: blur(11px);
+  z-index: 1999;
+}
+.navbar .logo a {
+  font-size: 60px;
+  font-weight: bold;
+  margin-left: 20px;
+}
+.navbar .links {
+  display: flex;
+  gap: 1.25rem;
+}
+
+.action_btn {
+  background-color: white;
+  color: orange;
+  padding: 0.5rem 2rem;
+  border: none;
+  outline: none;
+  border-radius: 10px;
+  font-size: 0.5rem;
+  cursor: pointer;
+  margin-right: 40px;
+  border-color: orange;
+}
+.action_btn:hover {
+  color: white;
+  background-color: orange;
+  scale: 1.05;
+}
+
+/* responsive design */
+@media (max-width: 500px) {
+  .navbar .links {
+    display: block;
+    position: absolute;
+    top: 0px;
+    right: 30px;
+    font-size: 15px;
+    background-color: white;
+  }
+  .navbar .action_btn {
+    display: none;
+  }}
+      body {
+        background-color: whitesmoke;
+        background-image: linear-gradient(to top, rgb(223, 177, 91), white);
+      }
+      h3 {
+        text-align: center;
+        padding-bottom: 30px;
+        padding-top: 30px;
+        color: orange;
+        font-size: 30px;
+        padding-top: 70px;
+      }
+      p {
+        color: gray;
+        line-height: 30px;
+        text-align: center;
+      }
+      .ke {
+        text-align: center;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="navbar">
+        <div class="logo"><a href="#"><img src="https://cdn.prod.website-files.com/630c89e33df16d6893e94a91/630d07362115daab7eefe2a9_Full%20Logo.svg"</a></div>
+        <ul class="links">
+            <li><a href="safeboda.html">Home</a></li>
+            <li><a href="business.html">SafeBoda for Business</a></li>
+            <li><a href="payment.html">Payments</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="blog.html">Our Blog</a></li>
+            <li><a href="faqs.html">FAQs</a></li>
+            <li><a href="joinus.html">Join Us</a></li>
+        </ul>
+        <a href="#" class="action_btn" onclick="alert('get more information by downloading our app on goggle store or apple store &#128519;')">DOWNLOAD APP</a>
+      </div>
+    </header>
+    <h3>SafeBoda Blog</h3>
+    <p>
+      Welcome to the SafeBoda blog - your hub for road stories, safety tips,
+      and<br />
+      our journey towards safer urban transport. Join us on this ride!
+    </p>
+    <br />
+
+    <div class="ke">
+      <img
+        src="https://cdn.prod.website-files.com/630d82353acada086802b434/6a3a57fe671eafb06a7b7673_IMG_0071-p-800.jpg"
+        alt="boda"
+        width="350px"
+        height="350px"
+      />
+    </div>
+    <p>
+      Life doesn't always leave room for uncertainty, especially when it comes
+      to<br />
+      getting from one place to another. Whether you're catching an early
+      morning flight, attending an important business meeting,<br />
+      dropping children off at school, planning a day of client visits, or
+      sending an urgent package, knowing that<br />
+      your transport is already arranged can make all the difference.<br />
+      That's why SafeBoda has introduced Scheduled Trips, a new feature that
+      allows customers to book boda<br />
+      rides, SafeCar trips, and Insured deliveries in advance, giving you
+      greater control over your time and <br />peace of mind.<br />
+      With just a few taps on the SafeBoda App, you can choose your pickup
+      location, preferred date and exact <br />pickup time. Whether you're
+      booking for yourself or someone else, your trip is reserved in advance at
+      a <br />fixed fare, subject to the applicable terms and conditions.
+    </p>
+  </body>
+</html>

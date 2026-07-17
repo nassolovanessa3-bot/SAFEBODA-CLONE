@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>faqs</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+      }
+
+li {
+  list-style: none;
+}
+a {
+  text-decoration: none;
+  color: gray;
+  font-size: 10px;
+  font-weight: bold;
+}
+a:hover {
+  color: orange;
+  font-weight: lighter;
+}
+header {
+  position: relative;
+  padding: 0;
+}
+.navbar {
+  width: 100%;
+  height: 60px;
+  
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: fixed;
+  top: 0px;
+  background-color: rgba(225, 225, 225, 0.47);
+  backdrop-filter: blur(11px);
+  z-index: 1999;
+}
+.navbar .logo a {
+  font-size: 60px;
+  font-weight: bold;
+  margin-left: 20px;
+}
+.navbar .links {
+  display: flex;
+  gap: 1.25rem;
+}
+
+.action_btn {
+  background-color: white;
+  color: orange;
+  padding: 0.5rem 2rem;
+  border: none;
+  outline: none;
+  border-radius: 10px;
+  font-size: 0.5rem;
+  cursor: pointer;
+  margin-right: 40px;
+  border-color: orange;
+}
+.action_btn:hover {
+  color: white;
+  background-color: orange;
+  scale: 1.05;
+}
+
+/* responsive design */
+@media (max-width: 500px) {
+  .navbar .links {
+    display: block;
+    position: absolute;
+    top: 0px;
+    right: 30px;
+    font-size: 15px;
+    background-color: white;
+  }
+  .navbar .action_btn {
+    display: none;
+  }}
+      body {
+        color: whitesmoke;
+      }
+      h3 {
+        text-align: center;
+        color: black;
+        font-size: 30px;
+        font-weight: bold;
+        padding-top: 70px;
+      }
+      .que1 {
+        background-color: bisque;
+        border: 1px solid black;
+        border-radius: 50%;
+        text-align: center;
+        padding-bottom: 20px;
+        margin-bottom: 20px;
+      }
+      .que1 h6 {
+        padding-bottom: 20px;
+        padding-top: 20px;
+        color: orange;
+        font-size: 20px;
+      }
+      .que1 p {
+        padding-bottom: 20px;
+        color: gray;
+      }
+      .que2 {
+        background-color: bisque;
+        border: 1px solid black;
+        border-radius: 50%;
+        text-align: center;
+        padding-bottom: 20px;
+        margin-bottom: 20px;
+      }
+      .que2 h6 {
+        padding-bottom: 20px;
+        padding-top: 20px;
+        color: orange;
+        font-size: 20px;
+      }
+      .que2 p {
+        padding-bottom: 20px;
+        color: gray;
+      }
+      .que3 {
+        background-color: bisque;
+        border: 1px solid black;
+        border-radius: 50%;
+        text-align: center;
+        padding-bottom: 20px;
+        margin-bottom: 20px;
+      }
+      .que3 h6 {
+        padding-bottom: 20px;
+        padding-top: 20px;
+        color: orange;
+        font-size: 20px;
+      }
+      .que3 p {
+        padding-bottom: 20px;
+        color: gray;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="navbar">
+        <div class="logo"><a href="#"><img src="https://cdn.prod.website-files.com/630c89e33df16d6893e94a91/630d07362115daab7eefe2a9_Full%20Logo.svg"</a></div>
+        <ul class="links">
+            <li><a href="safeboda.html">Home</a></li>
+            <li><a href="business.html">SafeBoda for Business</a></li>
+            <li><a href="payment.html">Payments</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="blog.html">Our Blog</a></li>
+            <li><a href="faqs.html">FAQs</a></li>
+            <li><a href="joinus.html">Join Us</a></li>
+        </ul>
+        <a href="#" class="action_btn" onclick="alert('get more information by downloading our app on goggle store or apple store &#128519;')">DOWNLOAD APP</a>
+      </div>
+    </header>
+    <h3>Frequently Asked Questions</h3>
+    <br />
+    <div class="que1">
+      <h6>When I send money, does it go to my mobile money number?</h6>
+      <p>
+        When you send money, this amount goes to your SafeBoda Wallet and not
+        your mobile money account.<br />
+        However, when you select the withdraw button, you can send to your
+        mobile money wallet.
+      </p>
+    </div>
+
+    <div class="que2">
+      <h6>How do I send money to my friend?</h6>
+      <p>
+        Tap the send money option >> Enter the beneficiary's number >> Enter how
+        much you want to send >><br />
+        Confirm with your SafeBoda Wallet PIN
+      </p>
+    </div>
+
+    <div class="que3">
+      <h6>Does this service work 24/7?</h6>
+      <p>The service is available between 9:00am to 5:00pm from Mon-Friday</p>
+    </div>
+  </body>
+</html>
